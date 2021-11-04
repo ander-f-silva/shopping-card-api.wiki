@@ -1,4 +1,4 @@
-![Kaban](https://github.com/ander-f-silva/shopping-card-api/blob/main/kanban.png)# Simples descrição
+# Simples descrição
 
 Este documento contém informações sobre a solução para criar o aplicativo.
 
