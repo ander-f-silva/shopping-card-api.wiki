@@ -1,8 +1,8 @@
-# Introdução
+# Simples descrição
 
 Este documento contém informações sobre a solução para criar o aplicativo.
 
-# Desenho da arquitetura
+## Desenho da arquitetura
 
 Penso no layer model para organizar o código e também no model com infra local.
 
@@ -18,7 +18,7 @@ O desenho acima ilustra a arquitetura pensando no aplicativo que será executado
 
 O desenho acima ilustra a organização do código e como será o design/arquitetura do aplicativo.
 
-# Organização do projeto
+## Organização do projeto
 
-Estou utilizando o Kaban para organizar as tasks.
+Estou utilizando o Kaban para organizar as task's.
 
