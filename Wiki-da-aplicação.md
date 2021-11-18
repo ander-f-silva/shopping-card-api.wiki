@@ -1,6 +1,6 @@
 # Simples descrição
 
-Este documento contém informações sobre a solução para criar o aplicativo.
+Este documento contém informações de como organizei a arquitetura e design para desenvolver a solução.
 
 ### Desenho da arquitetura
 
