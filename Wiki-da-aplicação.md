@@ -4,7 +4,7 @@ Este documento contém informações de como organizei a arquitetura e design pa
 
 ### Desenho da arquitetura
 
-Penso no layer model para organizar o código e também no model com infra local.
+Primeiramente eu pensei na arquitetura focado na parte de infra e depois na separação do código em camadas. Como a minha aplicação usa containers para funcionar, pensei em uma solução usando Docker com Docker Composer e abaixo os detalhes de como será a implementação.
 
 **Infra**
 
@@ -17,6 +17,10 @@ O desenho acima ilustra a arquitetura pensando no aplicativo que será executado
 ![Layer application](https://github.com/ander-f-silva/shopping-card-api/blob/main/application-layer.png)
 
 O desenho acima ilustra a organização do código e como será o design/arquitetura do aplicativo.
+
+No modelo acima a comunição entre camadas será feita via interface, pois cada camada esconde a sua implementação e assim cada camada não conhece a sua implementação, dessa forma também facilitamos o uso de mocks para simular chamadas externas.
+
+Reparem que as classes de implementação esta com o modificar de subpacotes (no caso sem um marcação `public`), por que assim, somente os pacotes da classes visualizam a implementação se necessário.
 
 ### Organização do projeto
 
